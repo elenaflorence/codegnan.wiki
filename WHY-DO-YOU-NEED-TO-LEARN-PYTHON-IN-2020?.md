@@ -56,7 +56,7 @@ Coding based innovations are developing in the business and turning out to be ri
 
 · To make both portable and web applications 
 
-· in the number one spot of Data Science 
+· in the number one spot of [Data science](https://codegnan.com/data-science-course-online-certification-training) 
 
 · As the boss in Artificial Intelligence 
 
@@ -66,7 +66,7 @@ Python – an assortment of a broad library
 
 Python thinks of the choicest assortment of libraries that proves to be useful for the production of improvement or Data Science related activities. The assortment of libraries like NumPy, SciPy, Scikit-Learn, Matplotlib, StatsModels, Pandas, and a lot more libraries are the capacities that have altogether duplicated throughout the years. 
 
-To determine significant level numerical capacities and procedure on exhibits and lattices, Python has the simplest library for this named NumPy. On the off chance that you are into logical figuring, SciPy is for you that manages numerical reconciliation and investigation of logical information. Or on the other hand in the event that you need to investigate Python for information examination, Python has Pandas library for you that was based on NumPy. 
+To determine significant level numerical capacities and procedure on exhibits and lattices, Python has the simplest library for this named NumPy. On the off chance that you are into logical figuring, SciPy is for you that manages numerical reconciliation and investigation of logical information. Or on the other hand in the event that you need to investigate Python for information examination, [python](https://codegnan.com/python-course-online-certification-training) has Pandas library for you that was based on NumPy. 
 
 Web advancement related libraries can't be disregarded here! Python has a wide scope of web improvement systems libraries, for example, Django, Flask, Pyramid, TurboGears, Web2Py, Bottle, CherryPy, Hug, Falcon, Sanic, and FastAPI. 
 
